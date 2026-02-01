@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Tulipanes 🌷</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #fff0f5;
+      text-align: center;
+      margin: 0;
+      padding: 20px;
+    }
+    img {
+      width: 100%;
+      max-height: 60vh;
+      object-fit: cover;
+      border-radius: 12px;
+    }
+    #frase {
+      font-size: 1.4em;
+      margin-top: 20px;
+    }
+    button {
+      margin-top: 15px;
+      padding: 10px 20px;
+      font-size: 1em;
+      border: none;
+      border-radius: 8px;
+      background: #e91e63;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+  <img id="imagen" src="tulipan1.jpg">
+  <div id="frase"></div>
+  <button onclick="cambiar()">Nueva frase Galactica :v 🌸</button>
+
+  <script>
+    const frases = [
+      "Florece incluso en los días grises 🌷",
+      "Todo llega a su tiempo",
+      "Nunca dejes de crecer",
+      "Como los tulipanes, vuelve a florecer",
+      "Tu luz no depende del clima :)",
+      "Estoy orgulloso de la pipilectica xd"
+    ];
+
+    const imagenes = [
+      "tulipan1.jpg",
+      "tulipan2.jpg",
+      "tulipan3.jpg",
+      "tulipan4.jpg"
+    ];
+
+    function cambiar() {
+      document.getElementById("frase").innerText =
+        frases[Math.floor(Math.random() * frases.length)];
+
+      document.getElementById("imagen").src =
+        imagenes[Math.floor(Math.random() * imagenes.length)];
+    }
+
+    cambiar(); // al abrir la app
+  </script>
+
+</body>
+</html>
